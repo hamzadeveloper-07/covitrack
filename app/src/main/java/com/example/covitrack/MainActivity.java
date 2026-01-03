@@ -46,12 +46,10 @@ public class MainActivity extends AppCompatActivity {
        });
 
        welcome = findViewById(R.id.welcome);
-       welcome.setOnClickListener(new View.OnClickListener() {
-           @Override
-           public void onClick(View v) {
-               Intent intent = new Intent(MainActivity.this, welcome.class);
-               startActivity(intent);
-           }
-       });
+        welcome.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, welcome.class);
+            startActivity(intent);
+        });
+
     }
 }
